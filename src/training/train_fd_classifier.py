@@ -51,9 +51,9 @@ def parse_args():
 # ------------------------
 
 
-#BATCH_SIZE   = 1
-#EPOCHS       = 10
-#LR           = 1e-4
+BATCH_SIZE   = 1
+EPOCHS       = 10
+LR           = 1e-4
 WEIGHT_DECAY = 0.1
 BETAS        = (0.9, 0.95)
 EPS          = 1e-8
