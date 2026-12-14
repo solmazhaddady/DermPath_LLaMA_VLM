@@ -46,7 +46,7 @@ The proposed approach follows a two-stage design: stage 1 performs slide-level c
 
 1. **Feature Extraction**
 
-   * Whole-slide images are divided into patches
+   * Whole-slide images are divided into non-ovelapping patches
    * Features are extracted using pretrained CTransPath encoder
 
 2. **Classification**  (*stage 1*) 
